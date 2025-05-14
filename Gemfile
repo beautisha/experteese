@@ -18,10 +18,11 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 gem "html2haml"
-gem "sassc"
+gem "sass-rails"
 gem "haml-rails"
 gem 'jquery-ui-rails'
 gem 'rails-asset-jqueryui'
+gem 'bootstrap-sass'
 
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
@@ -68,3 +69,8 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "pg", "~> 1.5"
+gem 'activerecord-reset-pk-sequence'
+gem 'bcrypt'
+gem 'active_model_serializers'
