@@ -22,7 +22,7 @@ gem "sass-rails"
 gem "haml-rails"
 gem 'jquery-ui-rails'
 gem 'rails-asset-jqueryui'
-gem 'bootstrap-sass'
+gem 'bootstrap'
 
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]

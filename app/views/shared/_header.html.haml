@@ -1,7 +1,7 @@
-%ul
-  %li= link_to "Главная", main_index_path
-  %li= link_to "Контакты", main_contacts_path
-  %li= link_to "Помощь", main_help_path
-  %li= link_to "О нас", main_about_path
-  %li
-    %a{:href => "http://rubyonrails.org"} Ruby on Rails Website
+%ul.nav.nav-tabs
+  %li.nav-item= link_to "Главная", main_index_path, class: "nav-link"
+  %li.nav-item= link_to "Контакты", main_contacts_path, class: "nav-link"
+  %li.nav-item= link_to "Помощь", main_help_path, class: "nav-link"
+  %li.nav-item= link_to "О нас", main_about_path, class: "nav-link"
+  %li.nav-item
+    %a.nav-link{:href => "http://rubyonrails.org"} Ruby on Rails Website

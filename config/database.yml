@@ -18,6 +18,7 @@ development:
   pool: 5
   username: <%= Rails.application.credentials.database[:user] %>
   password: <%= Rails.application.credentials.database[:password] %>
+
 test:
   adapter: postgresql
   encoding: unicode
@@ -25,6 +26,7 @@ test:
   pool: 5
   username: <%= Rails.application.credentials.database[:user] %>
   password: <%= Rails.application.credentials.database[:password] %>
+
 production:
   adapter: postgresql
   encoding: unicode
