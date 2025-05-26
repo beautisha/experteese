@@ -1,7 +1,18 @@
-%ul.nav.nav-tabs
+%ul.nav.nav-tabs.d-flex.justify-content-center
   %li.nav-item= link_to "Главная", main_index_path, class: "nav-link"
   %li.nav-item= link_to "Контакты", main_contacts_path, class: "nav-link"
   %li.nav-item= link_to "Помощь", main_help_path, class: "nav-link"
   %li.nav-item= link_to "О нас", main_about_path, class: "nav-link"
   %li.nav-item
     %a.nav-link{:href => "http://rubyonrails.org"} Ruby on Rails Website
+  - if logged_in?
+    %li.nav-item= link_to "Users", "#"
+    %li.dropdown
+      %a.dropdown-toggle{"data-bs-toggle" => "dropdown"}
+      %ul.dropdown-menu
+        %li= link_to "Profile", current_user
+        %li= link_to "Settings", '#'
+        %li.divider
+        %li= link_to "Log out", logout_path, method: "delete"
+  - else
+    %li= link_to "Log in", login_path

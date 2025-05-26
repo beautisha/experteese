@@ -1,4 +1,12 @@
 Rails.application.routes.draw do
+  get "sessions/new"
+  namespace :api do
+    get "api/next_image"
+    get "api/prev_image"
+  end
+  get "work/index"
+  get "work/choose_theme"
+  get "work/display_theme"
   resources :themes
   resources :values
   resources :images
@@ -16,7 +24,13 @@ Rails.application.routes.draw do
   # Render dynamic PWA files from app/views/pwa/* (remember to link manifest in application.html.erb)
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
-
+  match 'work', to: 'work#index',                  via: 'get'
+  get 'choose_theme', to: 'work#choose_theme'
+  post 'display_theme', to: 'work#display_theme'
   # Defines the root path route ("/")
-  # root "posts#index"
+  get 'signup', to: 'users#new'
+  get 'login', to: 'sessions#new'
+  post 'login', to: 'sessions#create'
+  delete 'logout', to: 'sessions#destroy'
+  root "main#index"
 end

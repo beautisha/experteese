@@ -1,0 +1,33 @@
+.container.d-flex
+  .image
+    .row
+      .col-md-3
+
+  .left_controls.w-25
+    .select_theme
+    = render 'work/button_theme_select', locale: @current_locale
+  %br
+  .col-md-9
+    .image_display
+      .row.image
+        .col-md-12
+          %h2.up-theme{:title => "theme_name"}
+            #{@selected_theme}
+        .col-md-12
+          %h3.up{:title => "Image file name"}
+            #{@selected_image_name}
+        .col-md-1
+          .img-left-side
+            %h3{:title => "list to previous image"}
+              %img{:alt => "left", :src => 'assets/vlevo.png'}
+        .col-md-10
+          .img-center.h-75{:title => "Default image"}
+            %img{:alt => "Default Image", :src =>
+            'assets/pictures/raduga5.jpg',
+            :title => "Default image",
+            :style => "height:100%; width: 100%; object-fit: contain" }
+            .image_user_value{:title => "Expert value"}
+        .col-md-1
+          .img-right-side
+            %h3{:title => "list to next image"}
+              %img{:alt => "right", :src => 'assets/vpravo.png'}

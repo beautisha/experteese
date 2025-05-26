@@ -1,0 +1,17 @@
+.container.form_c
+  %h2.text-center Log in
+  = form_for(:session, url: login_path) do |f|
+    = f.label :email
+    %br
+    = f.email_field :email
+    = f.label :password
+    %br
+    = f.password_field :password
+    %br
+    %br
+    = f.submit "Log in", class: "btn btn-primary"
+
+  %br
+  %p.text-center
+    New user?
+    = link_to "Sign up now!", signup_path

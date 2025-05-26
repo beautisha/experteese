@@ -20,6 +20,7 @@ gem "jbuilder"
 gem "html2haml"
 gem "sass-rails"
 gem "haml-rails"
+gem 'jquery-rails'
 gem 'jquery-ui-rails'
 gem 'rails-asset-jqueryui'
 gem 'bootstrap'

@@ -1,0 +1,14 @@
+.form_select
+  = form_tag(display_theme_path, remote: true, :format => "js") do
+    = select_tag :theme,
+     options_for_select(@themes, selected: @selected_theme),
+     prompt: 'Выберите тему для оценки',
+     onchange:  "document.querySelector('.subm').click()", class: "w-75 mb-1"
+    = submit_tag("subm", class: "visually-hidden subm")
+
+:javascript
+  function myFunc() {
+    document.getElementById('theme').onchange = function(event) {
+      document.getElementsByClassName('form_select').submit()
+    }
+  }

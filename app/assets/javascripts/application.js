@@ -1,8 +1,8 @@
 //= require_self
 
+//= require jquery
 //= require jquery-ui
-
-//= require turbo
+//= require rails-ujs
 //= require bootstrap
 
 //= require_tree
