@@ -415,6 +415,7 @@ DEPENDENCIES
   jquery-ui-rails
   kamal
   pg (~> 1.5)
+  popper_js
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.2)

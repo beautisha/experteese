@@ -48,6 +48,8 @@ var pathImage = "assets/pictures/" + oneImageFile;
 $(".img-center").attr({title: "Selected image" });
 $(".img-center img").attr({alt: "Selected Image", src: pathImage, title: "Selected image"});
 
+
+
 $('.img-right-side').click(function(event) {
     event.stopImmediatePropagation(); // would stop the event from bubbling to parent elements,
     $.ajax({		type: "get",	url: "api/api/next_image",		data: { index: imageCurrentIndex,

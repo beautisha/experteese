@@ -40,13 +40,7 @@ class Api::ApiController < ApplicationController
     current_index = params[:index].to_i
     theme_id = params[:theme_id].to_i
     length = params[:length].to_i
-    logger.info "lfff
-#{theme_id.inspect} "
-    logger.info "laaa
-#{current_index.inspect} "
     new_image_index = prev_index(current_index, length)
-    logger.info "laaa
-#{new_image_index.inspect} "
     next_image_data = show_image(theme_id, new_image_index)
 
     respond_to do |format|
